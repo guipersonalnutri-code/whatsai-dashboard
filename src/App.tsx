@@ -1,15 +1,24 @@
-function App() {
-  return (
-    <div className="min-h-screen bg-slate-100 flex items-center justify-center">
-      <div className="rounded-xl bg-white shadow-xl p-10">
-        <h1 className="text-4xl font-bold text-blue-600">
-          WhatsAI Dashboard 🚀
-        </h1>
+import { useEffect, useState } from "react";
 
-        <p className="mt-4 text-gray-600">
-          Tailwind CSS 4 funcionando!
-        </p>
-      </div>
+function App() {
+  const [data, setData] = useState<any>(null);
+
+  useEffect(() => {
+    fetch("http://localhost:3000/dashboard")
+      .then((response) => response.json())
+      .then((json) => setData(json))
+      .catch(console.error);
+  }, []);
+
+  return (
+    <div className="p-10">
+      <h1 className="text-3xl font-bold">
+        Teste Backend
+      </h1>
+
+      <pre className="mt-6 rounded bg-slate-900 p-6 text-green-400">
+        {JSON.stringify(data, null, 2)}
+      </pre>
     </div>
   );
 }

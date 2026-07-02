@@ -1,26 +1,3 @@
-export const dashboardStats = [
-  {
-    title: "Clientes",
-    value: "248",
-    icon: "👥",
-  },
-  {
-    title: "Conversas",
-    value: "1.280",
-    icon: "💬",
-  },
-  {
-    title: "Mensagens",
-    value: "8.492",
-    icon: "📩",
-  },
-  {
-    title: "IA",
-    value: "Online",
-    icon: "🤖",
-  },
-];
-
 export const activityData = [
   { day: "Seg", mensagens: 120 },
   { day: "Ter", mensagens: 180 },

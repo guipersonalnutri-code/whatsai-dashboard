@@ -2,7 +2,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 interface Props {
   title: string;
-  value: string;
+  value: string | number;
   icon: string;
 }
 
